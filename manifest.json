@@ -1,0 +1,17 @@
+{
+  "name": "Quadrans VI — Astronomical 4-Quarter Clock",
+  "short_name": "Quadrans VI",
+  "description": "4-Quarter, 6-Hour Astronomical Chronometer (6 PM Start, Lunar & Solar Calendars, Solstice Seasons)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
